@@ -34,6 +34,10 @@ _shrug_ If you find yourself installing Java 21 on Windows, please update these 
 ##### Eclipse
 Why would you do that to yourself?
 
+### Installing Docker/Docker Compose
+Check out this [page](https://docs.docker.com/engine/install/) to get started. If you are using Windows, you may need to install [Docker Desktop](https://docs.docker.com/desktop/).
+Check out this [page](https://docs.docker.com/compose/install/) to install Docker Compose.
+
 ### Running the Server
 #### Pick a Profile
 There are currently two different [profiles](https://www.baeldung.com/spring-profiles) that AbeChatServer can be run with.
