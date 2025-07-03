@@ -1,5 +1,5 @@
 # User Storage
-When a user is created, either via the web UI or by some other means, the password for that user is hashed using [Argon2](https://en.wikipedia.org/wiki/Argon2). Hashing is "one way encryption" that results in a unique set of characters for any input. It's not meant to be "un-hashed" back into the original password. In fact, it is very, very difficult to figure out what the original password was that created the hash. The only way is to guess passwords.
+When a user is created, either via the web UI or by some other means, the password for that user is hashed using [Argon2](https://en.wikipedia.org/wiki/Argon2). Hashing is "one way encryption" that results in a unique set of characters for any input. It's not meant to be "un-hashed" back into the original password. In fact, it is very, very difficult to figure out what the original password was that created the hash. The only way is to guess passwords and compare their hashes to the stored hash.
 That's effectively how the Abechat login works. When a password is entered, it is hashed and compared to the hash stored with the user trying to log in. A hash that matches results in a successful login, otherwise a failure.
 
 # Web UI Security
