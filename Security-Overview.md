@@ -4,6 +4,8 @@ That's effectively how the Abechat login works. When a password is entered, it i
 
 # Web UI Security
 The Web UI uses Spring Session to handle security. Once a user successfully logs in, they receive a session id from Spring that can be used to access restricted pages. Each request to restricted Web UI pages requires that session id be sent along as a header. Luckily, browsers should do this automatically.
+Spring by default stores these session ids in memory. This means once the server goes down, the sessions goes down and another login is required once the server is back up.
+There is an option to store session data in an external [Redis](https://github.com/redis/redis) store. Externalizing session data like this allows for a server to go down without forcing users to re-authenticate. It also allows multiple instances of the server (behind a load balancer, for example) to share session data. Using a Postgres database would have the same effect, but Redis accomplishes this with more efficiency. 
 
 # API Security
 Along with the Web UI, there is an API that mimics the functionality offered by the Web UI. This is in place so other clients can be created.
