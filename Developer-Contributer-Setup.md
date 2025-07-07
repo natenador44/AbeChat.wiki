@@ -122,8 +122,13 @@ docker compose up abechat-server
 ```
 You can also run the old fashioned way described above or through your IDE.
 
-##### Docker Desktop
-_shrug_ I don't use this. Fill this in if you do, or wait until I get a chance to.
+##### Docker Desktop With VSCode(Windows)
+Download the docker desktop client from their website
+Download the 'docker' and 'dev container' extensions in vscode
+***IMPORTANT*** Make sure your .env file is populated before proceeding 
+While docker desktop is running, right click docker-compose.yml and select 'compose up'
+A terminal should load and run through the docker setup for this project
+Once the setup is complete check the docker desktop and you should see the abechat containers populated and running!
 
 #### Intellij IDEA
 You'll need to setup a Run Configuration. Here is an example.
