@@ -30,6 +30,8 @@ Note: The individual "pages" mentioned here don't all have to be separate pages.
 ## Optional Requirements
 - Store message history service side, so clients can search through their messages
 - Create a desktop client
+- Rich Text Messages
+-- Users can write their messages in Markdown, and all messages received are parsed and displayed as Markdown.
 
 ***
 
