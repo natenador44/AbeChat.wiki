@@ -31,10 +31,9 @@ Note: The individual "pages" mentioned here don't all have to be separate pages.
 - Store message history service side, so clients can search through their messages
 - Create a desktop client
 
+***
 
-***
-The rest of these stages are subject to change. We might decide to do these in different orders, or create new stages in front of others, stuff like that
-***
+_**The rest of these stages are subject to change. We might decide to do these in different orders, or create new stages in front of others, stuff like that**_
 
 # Stage 2 - Images
 Once these requirements are met, users should be able to upload or access already uploaded images (including GIFS) and attach them to chats as part of the conversation.
