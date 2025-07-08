@@ -17,6 +17,7 @@ Note: The individual "pages" mentioned here don't all have to be separate pages.
 - Have a page that allows a user to login to their account
 - Have a page that allows a user to start a new conversation or join an existing one, whether that be a direct message or a channel/room.
 - Have a page that allows a user to type a message, send that message, and view messages sent to them - either from a direct message or a channel/room.
+- Will establish a websocket connection with the server so the client can send and receive messages.
 
 #### Service
 - Endpoint for creating accounts
