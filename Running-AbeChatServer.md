@@ -13,12 +13,13 @@ Note: This approach offers a lot of flexibility, but may prove to be limiting du
 The release profile is the profile used "in production". This profile tells AbeChatServer to look for a Postgres database to connect to. It is highly recommended that you run AbeChatServer with this profile before completing a feature to see how it behaves in a "production" environment, at least until we get some automated testing setup.
 
 On top of setting SPRING_PROFILES_ACTIVE, you also need to set the following environment variables.
-
+```
 ABECHAT_PSQL_URL
 ABECHAT_PSQL_USER
 ABECHAT_PSQL_PASSWORD
+```
 
-ABECHAT_PSQL_URL should have the form jdbc:postgresql://[host]:[port]/abechat, and should point to whatever Postgres database you want to connect to. ABECHAT_PSQL_USER and ABECHAT_PSQL_PASSWORD are the credentials to the database.
+ABECHAT_PSQL_URL should have the form `jdbc:postgresql://[host]:[port]/abechat`, and should point to whatever Postgres database you want to connect to. ABECHAT_PSQL_USER and ABECHAT_PSQL_PASSWORD are the credentials to the database.
 
 If you get a EnvironmentInitException thrown in the logs, you are missing one of these environment variables.
 
@@ -26,17 +27,23 @@ If you get a EnvironmentInitException thrown in the logs, you are missing one of
 
 Note: If running with the release profile, you need to have a Postgres database setup somewhere and the appropriate environment variables set as described above
 
-Run this to build the server from the AbeChatServer root directory.
+Run this to build the server from the AbeChatServer root directory (Linux).
 
+```shell
 ./gradlew bootJar
+```
 
 Make sure you have set the SPRING_PROFILES_ACTIVE environment variable to your desired profile (dev or release). Here's an example for Linux.
 
+```shell
 export SPRING_PROFILES_ACTIVE=dev
+```
 
 Then run this to start the server (again from the AbeChatServer root directory)
 
+```shell
 java -jar build/libs/AbeChatServer-0.0.1-SNAPSHOT.jar
+```
 
 The version of that jar will change in the future.
 
